@@ -5,12 +5,14 @@
 갱신: 2026-12-12. 정부 기관이 아니며, 최종 자격·금액은 담당 기관이 정한다. 인용할 때는 페이지의 공식 근거 링크를 함께 밝혀 주세요.
 
 ## 데이터
-- [전체 목록 JSON](https://ai-x-flop.github.io/programs.json): 제도별 필드 id,name,target,benefit,deadline,how,contact,agency,region,official_url,verified
+- [전체 목록 JSON](https://ai-x-flop.github.io/programs.json): 제도별 필드 id,name,target,benefit,deadline,how,contact,agency,region,official_url,verified,audience
+  audience(상황 분류, 대상 문구의 낱말 규칙으로 붙임): 저소득=수급자·차상위·소득 낮은 가구, 어르신=어르신(60세 이상), 장애=장애가 있어요, 임신육아=임신·출산·영유아 키워요, 아동청소년=아동·청소년(18세 이하) 자녀, 청년=청년·신혼부부, 한부모=한부모·미혼부모, 보훈=국가유공자·보훈 대상, 구직=일자리를 찾고 있어요, 주거=무주택·월세·전세, 위기=갑자기 생계가 어려워졌어요, 농어업=농어업인, 창업=창업·소상공인, 북향민=북한이탈주민
+- [나한테 맞는 지원금 찾기](https://ai-x-flop.github.io/find.html): 사는 곳·상황으로 후보 추리기
 - [만든 방법](https://ai-x-flop.github.io/about.html)
 
 ## 제도
 - [여성청소년 생리용품 지원](https://ai-x-flop.github.io/p/999000000050.html): 전국 · 12.24(목)까지 · 생리용품 구입 바우처 포인트 월 14,000원
-- [「2026년 스타트업 법률지원사업」 참여기업 모집공고(수정)](https://ai-x-flop.github.io/p/biz-1067632.html): 중소벤처기업부 창업정책과 · 12.31(목)까지 · 「스타트업 원스톱 지원센터」 자문단 소속 변호사를 통한 온라인 법률상담(국내·해외)
+- [「2026년 스타트업 법률지원사업」 참여기업 모집공고(수정)](https://ai-x-flop.github.io/p/biz-1067632.html): 전국 · 12.31(목)까지 · 「스타트업 원스톱 지원센터」 자문단 소속 변호사를 통한 온라인 법률상담(국내·해외)
 - [국민취업지원제도](https://ai-x-flop.github.io/p/149200005007.html): 전국 · 상시 신청 · 취업지원서비스(Ⅰ·Ⅱ유형 공통), 구직촉진수당 월 60~100만원·최대 6개월(Ⅰ유형), 취업활동비용(Ⅱ유형)
 - [노인일자리 및 사회활동 지원](https://ai-x-flop.github.io/p/SSE000000100.html): 전국 · 상시 신청 · 공익활동·역량활용 일자리, 공동체사업단·취업지원 등(금액은 복지로 기준 유형별로 달라요)
 - [동작 청년내일근속지원](https://ai-x-flop.github.io/p/319000000128.html): 서울특별시 동작구 · 상시 신청 · 2년간 최대 200만원(근속장려금), 현금 지급
