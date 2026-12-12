@@ -8,6 +8,7 @@
 - [전체 목록 JSON](https://ai-x-flop.github.io/programs.json): 제도별 필드 id,name,target,benefit,deadline,how,contact,agency,region,official_url,verified,audience
   audience(상황 분류, 대상 문구의 낱말 규칙으로 붙임): 저소득=수급자·차상위·소득 낮은 가구, 어르신=어르신(60세 이상), 장애=장애가 있어요, 임신육아=임신·출산·영유아 키워요, 아동청소년=아동·청소년(18세 이하) 자녀, 청년=청년·신혼부부, 한부모=한부모·미혼부모, 보훈=국가유공자·보훈 대상, 구직=일자리를 찾고 있어요, 주거=무주택·월세·전세, 위기=갑자기 생계가 어려워졌어요, 농어업=농어업인, 창업=창업·소상공인, 북향민=북한이탈주민
 - [나한테 맞는 지원금 찾기](https://ai-x-flop.github.io/find.html): 사는 곳·상황으로 후보 추리기
+- 원격 MCP 서버(Streamable HTTP, 인증 없음, 읽기 전용): https://jiwon-mcp.ai-x-flop.workers.dev/mcp — 도구 search_programs(query, region, situations, limit)·get_program(id)·list_situations
 - [만든 방법](https://ai-x-flop.github.io/about.html)
 
 ## 제도
