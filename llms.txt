@@ -11,6 +11,7 @@
 - 제도 하나의 모든 필드: https://ai-x-flop.github.io/p/<id>.json (사람용 페이지는 https://ai-x-flop.github.io/p/<id>.html)
 - 지역별 전체 목록: https://ai-x-flop.github.io/r/<시도 또는 전국>.html
 - [나한테 맞는 지원금 찾기](https://ai-x-flop.github.io/find.html): 사는 곳·상황으로 후보 추리기
+- [마감 임박·곧 신청 시작](https://ai-x-flop.github.io/soon.html): 60일 안 마감 제도와 이번 달·다음 달 신청 시기 문구가 있는 제도. 데이터 https://ai-x-flop.github.io/data/deadlines.json
 - 원격 MCP 서버(Streamable HTTP, 인증 없음, 읽기 전용): https://jiwon-mcp.ai-x-flop.workers.dev/mcp — 도구 search_programs(query, region, situations, limit)·get_program(id)·list_situations
 - [만든 방법](https://ai-x-flop.github.io/about.html)
 
