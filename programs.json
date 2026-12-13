@@ -1,7 +1,7 @@
 {
  "site": "지원금체크",
- "updated": "2026-12-12",
- "count": 89,
+ "updated": "2026-12-13",
+ "count": 90,
  "programs": [
   {
    "id": "999000000050",
@@ -490,7 +490,7 @@
     }
    ],
    "official_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/154300005042",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "농어업"
    ],
@@ -534,7 +534,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999119&bnefType=all&svcId=999000000036",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "저소득",
     "장애",
@@ -1571,7 +1571,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156218&bnefType=all&svcId=183000000010",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "보훈"
    ],
@@ -1616,7 +1616,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156316&bnefType=all&svcId=183000000011",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "보훈"
    ],
@@ -1660,7 +1660,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156417&bnefType=all&svcId=183000000013",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "장애",
     "보훈"
@@ -1705,7 +1705,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2148019&bnefType=all&svcId=183000000005",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "저소득",
     "아동청소년",
@@ -1753,7 +1753,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=760820&bnefType=all&svcId=SD0000016137",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "아동청소년",
     "위기"
@@ -1806,7 +1806,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=900010&bnefType=all&svcId=135200005003",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "저소득",
     "위기"
@@ -1853,7 +1853,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=900011&bnefType=all&svcId=135200005004",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "위기"
    ],
@@ -1904,7 +1904,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=900008&bnefType=all&svcId=135200005001",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "주거",
     "위기"
@@ -1958,7 +1958,7 @@
     }
    ],
    "official_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/397000000113",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "저소득",
     "어르신"
@@ -2003,7 +2003,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156421&bnefType=all&svcId=183000000017",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "어르신",
     "보훈"
@@ -2051,7 +2051,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=806439&bnefType=all&svcId=315000000114",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "아동청소년",
     "한부모"
@@ -2102,7 +2102,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810326&bnefType=all&svcId=497000000124",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "임신육아"
    ],
@@ -2146,7 +2146,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156422&bnefType=all&svcId=183000000018",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "보훈"
    ],
@@ -2190,7 +2190,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156424&bnefType=all&svcId=183000000020",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "보훈"
    ],
@@ -2238,7 +2238,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=681344&bnefType=all&svcId=SPE000000010",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "저소득",
     "장애"
@@ -2287,7 +2287,7 @@
     }
    ],
    "official_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/627000000112",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "저소득",
     "장애",
@@ -2333,7 +2333,7 @@
     }
    ],
    "official_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/644000000221",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "저소득",
     "장애",
@@ -2394,7 +2394,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=756537&bnefType=all&svcId=SD0000016119",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "저소득",
     "장애"
@@ -2443,7 +2443,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999159&bnefType=all&svcId=SBA000000050",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "저소득"
    ],
@@ -2493,7 +2493,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=716770&bnefType=all&svcId=SSE000000020",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "어르신"
    ],
@@ -2590,7 +2590,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=812800&bnefType=all&svcId=449000000143",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "아동청소년",
     "청년",
@@ -2642,7 +2642,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2121703&bnefType=all&svcId=138300000051",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "저소득",
     "아동청소년",
@@ -2695,7 +2695,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=811600&bnefType=all&svcId=135200005017",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [],
    "url": "https://ai-x-flop.github.io/p/135200005017.html"
   },
@@ -2739,7 +2739,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2119703&bnefType=all&svcId=352000000119",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "저소득",
     "임신육아"
@@ -2796,7 +2796,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2107906&bnefType=all&svcId=359000000113",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "임신육아"
    ],
@@ -2845,7 +2845,7 @@
     }
    ],
    "official_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/322000000107",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "임신육아"
    ],
@@ -2894,7 +2894,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=741282&bnefType=all&svcId=PTR000050390",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "저소득",
     "임신육아"
@@ -2935,7 +2935,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004300&bnefType=all&svcId=611000000139",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "저소득",
     "임신육아"
@@ -2984,7 +2984,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2101901&bnefType=all&svcId=303000000114",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "임신육아"
    ],
@@ -3028,7 +3028,7 @@
     }
    ],
    "official_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/378000000143",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "임신육아"
    ],
@@ -3074,7 +3074,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=717971&bnefType=all&svcId=GMW000000260",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "장애",
     "임신육아"
@@ -3167,7 +3167,7 @@
     }
    ],
    "official_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/628000000735",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "임신육아"
    ],
@@ -3212,7 +3212,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000333&bnefType=all&svcId=427000000195",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "임신육아",
     "아동청소년"
@@ -3257,7 +3257,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005771&bnefType=all&svcId=383000000127",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "임신육아"
    ],
@@ -3297,7 +3297,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006393&bnefType=all&svcId=522000000124",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "임신육아",
     "아동청소년"
@@ -3345,7 +3345,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003013&bnefType=all&svcId=350000000105",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "임신육아"
    ],
@@ -3389,7 +3389,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002082&bnefType=all&svcId=427000000207",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "임신육아",
     "아동청소년"
@@ -3432,7 +3432,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003224&bnefType=all&svcId=322000000109",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "임신육아",
     "아동청소년"
@@ -3478,7 +3478,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002479&bnefType=all&svcId=630000000124",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "임신육아"
    ],
@@ -3524,7 +3524,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001972&bnefType=all&svcId=502000000209",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "임신육아",
     "아동청소년"
@@ -3569,7 +3569,7 @@
     }
    ],
    "official_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/515000000101",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "임신육아"
    ],
@@ -3618,11 +3618,59 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005856&bnefType=all&svcId=519000000128",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "임신육아"
    ],
    "url": "https://ai-x-flop.github.io/p/519000000128.html"
+  },
+  {
+   "id": "643000000156",
+   "name": "충청북도 출산육아수당 지원",
+   "category": "임신·출산",
+   "region": "충청북도",
+   "agency": "충청북도",
+   "target": "2023년 1월 1일 이후에 태어난 아동 중, 충청북도에 주민등록상 거주하는 부 또는 모와 주소를 함께 둔 아동",
+   "benefit": "현금 1천만원 (출생연도별로 회차를 나누어 지급)",
+   "deadline": "상시 신청",
+   "deadline_end": null,
+   "how": "부 또는 모가 출생아동의 주민등록상 읍면동 행정복지센터를 방문하여 신청",
+   "contact": "충청북도 인구청년정책담당관 043-220-4764 및 시·군 담당 부서",
+   "documents": [
+    "신분증",
+    "서비스 신청서",
+    "위임장(대리인 신청의 경우, 도 홈페이지 공지사항 참고)",
+    "통장사본(계좌번호 불일치 확인용)"
+   ],
+   "faq": [
+    {
+     "q": "신청을 늦게 하면 지난 회차도 받을 수 있나요?",
+     "a": "아니요. 자료에 따르면 언제든 신청할 수 있지만, 신청일 이전 회차는 지급되지 않아요."
+    },
+    {
+     "q": "부모가 직접 가기 어려우면 어떻게 하나요?",
+     "a": "부득이한 경우 보호자의 대리인이 신청할 수 있어요. 이때 위임장이 필요하며, 위임장은 도 홈페이지 공지사항을 참고하라고 안내되어 있어요."
+    },
+    {
+     "q": "아동수당이나 첫만남이용권과 같이 신청할 수 있나요?",
+     "a": "네. 정부24 행복출산 통합신청서를 통해 아동수당, 첫만남이용권, 부모급여 등과 함께 신청할 수 있어요. 별도로 신청하실 때는 방문이 필요해요."
+    },
+    {
+     "q": "어디에 신청하나요?",
+     "a": "출생아동의 주민등록상 읍면동 행정복지센터를 방문해 신청하시면 돼요."
+    },
+    {
+     "q": "사는 시·군의 문의처는 어디인가요?",
+     "a": "충청북도 인구청년정책담당관 043-220-4764, 청주시 여성가족과 043-201-1762, 청주시 상당구 주민복지과 043-201-5176, 청주시 서원구 주민복지과 043-201-6175, 청주시 흥덕구 주민복지과 043-201-7172, 청주시 청원구 주민복지과 043-201-8175, 충주시 기획예산과 043-850-3548, 제천시 미래정책과 043-641-5909, 보은군보건소 건강증진과 043-540-5615, 옥천군보건소 건강관리과 043-730-2153, 영동군보건소 건강증진과 043-740-5933, 증평군보건소 건강증진팀 043-835-4226, 진천군보건소 건강증진과 043-539-7363, 괴산군보건소 건강증진과 043-830-2356, 음성군보건소 건강증진과 043-871-2172, 단양군보건소 보건사업과 043-420-3275예요."
+    }
+   ],
+   "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2107404&bnefType=all&svcId=643000000156",
+   "verified": "2026-12-13",
+   "audience": [
+    "임신육아",
+    "아동청소년"
+   ],
+   "url": "https://ai-x-flop.github.io/p/643000000156.html"
   },
   {
    "id": "SD0000002014",
@@ -3670,7 +3718,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=575762&bnefType=all&svcId=SD0000002014",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "저소득",
     "임신육아"
@@ -4182,7 +4230,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=72548&bnefType=all&svcId=SSE000000170",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "저소득",
     "어르신"
@@ -4228,7 +4276,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=16171&bnefType=all&svcId=WII000000320",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "어르신",
     "장애"
@@ -4273,7 +4321,7 @@
     }
    ],
    "official_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/WII000000400",
-   "verified": "2026-12-10",
+   "verified": "2026-12-12",
    "audience": [
     "장애",
     "아동청소년"
