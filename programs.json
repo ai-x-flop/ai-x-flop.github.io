@@ -1,7 +1,7 @@
 {
  "site": "지원금체크",
- "updated": "2026-12-20",
- "count": 99,
+ "updated": "2026-12-21",
+ "count": 101,
  "programs": [
   {
    "id": "999000000050",
@@ -54,6 +54,57 @@
     "한부모"
    ],
    "url": "https://ai-x-flop.github.io/p/999000000050.html"
+  },
+  {
+   "id": "biz-1073403",
+   "name": "2026년 하반기 창업보육센터 신규 사업자 모집 공고",
+   "category": "중소기업지원",
+   "region": "전국",
+   "agency": "중소벤처기업부 창업생태계과",
+   "target": "기존 1인창조기업지원센터, 중장년기술창업센터 사업자 중 신규로 창업보육센터사업자 지정을 받으려는 기관",
+   "benefit": "'창업보육센터사업자 지정서' 발급, 해당 창업보육센터에 세제 혜택 및 소속 입주기업 사업화 등 지원",
+   "deadline": "12.28(월)까지",
+   "deadline_end": "2026-12-28",
+   "how": "해당지역 지방중소벤처기업청 담당자 이메일로 신청한 뒤, 유선으로 접수내역을 확인해요",
+   "contact": "중소벤처기업부 창업생태계과 044-204-7667 또는 해당지역 지방중소벤처기업청",
+   "documents": [
+    "BI 지정(변경) 신청서",
+    "BI 사업계획서",
+    "정관 및 법인등기사항전부증명서(법인 경우에만 해당)",
+    "전문인력 보유현황(4대보험 가입증명서 등)",
+    "장비 확보 증빙서류(시설명세서 등)",
+    "공간 확보 증빙서류(건물 등기부등본, 임대 계약서 등)",
+    "지역의 창업수요, 운영성과 등 지원 필요성에 대한 참고자료(자체양식)",
+    "개인정보 수집·이용·제공 동의서"
+   ],
+   "faq": [
+    {
+     "q": "일반 창업기업이나 다른 사업자도 신청할 수 있나요?",
+     "a": "이 공고의 신청 대상은 기존 1인창조기업지원센터, 중장년기술창업센터 사업자 중 신규로 창업보육센터사업자 지정을 받으려는 기관이에요. 일반 사업자의 신규 선정 공고 여부는 2027년 내부 여건 등을 고려해 결정할 예정이라고 안내되어 있어요."
+    },
+    {
+     "q": "지정되면 무엇을 지원받나요?",
+     "a": "'창업보육센터사업자 지정서'를 발급받고, 해당 창업보육센터에 세제 혜택과 소속 입주기업 사업화 등의 지원을 받을 수 있어요. 세제 혜택의 구체적인 범위는 문의처에 확인해 주세요."
+    },
+    {
+     "q": "어디로 신청하나요?",
+     "a": "해당지역 지방중소벤처기업청 담당자 이메일로 신청해요. 신청 후에는 유선으로 접수내역을 꼭 확인해야 해요."
+    },
+    {
+     "q": "지금 지정요건을 다 갖추지 못했어도 신청할 수 있나요?",
+     "a": "신청요건은 'BI 지정요건을 충족했거나, 향후 지정요건 충족을 위한 계획이 있을 것'이에요. 다만 신청기관은 현장점검 완료일 전까지 지정요건을 충족해야 해요."
+    },
+    {
+     "q": "현장점검은 언제 하나요?",
+     "a": "공고에는 현장점검 일정이 2026.12.29.(화) ~ 로 적혀 있어요. 구체적인 일정은 해당지역 지방중소벤처기업청에 확인해 주세요."
+    }
+   ],
+   "official_url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073403",
+   "verified": "2026-12-21",
+   "audience": [
+    "창업"
+   ],
+   "url": "https://ai-x-flop.github.io/p/biz-1073403.html"
   },
   {
    "id": "biz-1073062",
@@ -1101,7 +1152,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2122936&bnefType=all&svcId=134200005012",
-   "verified": "2026-12-17",
+   "verified": "2026-12-20",
    "audience": [
     "임신육아",
     "아동청소년"
@@ -1145,7 +1196,7 @@
     }
    ],
    "official_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/641000000139",
-   "verified": "2026-12-17",
+   "verified": "2026-12-20",
    "audience": [
     "아동청소년"
    ],
@@ -1191,7 +1242,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002417&bnefType=all&svcId=650000000246",
-   "verified": "2026-12-17",
+   "verified": "2026-12-20",
    "audience": [
     "저소득",
     "아동청소년"
@@ -1240,7 +1291,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999132&bnefType=all&svcId=WII000000310",
-   "verified": "2026-12-17",
+   "verified": "2026-12-20",
    "audience": [],
    "url": "https://ai-x-flop.github.io/p/WII000000310.html"
   },
@@ -1287,7 +1338,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=592721&bnefType=all&svcId=GES000000150",
-   "verified": "2026-12-17",
+   "verified": "2026-12-20",
    "audience": [
     "저소득",
     "아동청소년"
@@ -1336,7 +1387,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003525&bnefType=all&svcId=571000000116",
-   "verified": "2026-12-17",
+   "verified": "2026-12-20",
    "audience": [
     "임신육아"
    ],
@@ -1440,7 +1491,7 @@
     }
    ],
    "official_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/423000000362",
-   "verified": "2026-12-17",
+   "verified": "2026-12-20",
    "audience": [
     "아동청소년"
    ],
@@ -1486,7 +1537,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2132016&bnefType=all&svcId=134200005036",
-   "verified": "2026-12-17",
+   "verified": "2026-12-20",
    "audience": [
     "임신육아",
     "아동청소년"
@@ -1536,7 +1587,7 @@
     }
    ],
    "official_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/SPE000000020",
-   "verified": "2026-12-17",
+   "verified": "2026-12-20",
    "audience": [
     "저소득",
     "장애",
@@ -3899,6 +3950,50 @@
     "아동청소년"
    ],
    "url": "https://ai-x-flop.github.io/p/322000000109.html"
+  },
+  {
+   "id": "511000000119",
+   "name": "출산육아지원금 지원",
+   "category": "임신·출산",
+   "region": "경상북도 상주시",
+   "agency": "경상북도 상주시",
+   "target": "출생일 기준으로 부 또는 모가 관내에 주민등록을 두고 거주하는 부부가 출산한 출생아, 타 시·군·구에서 부 또는 모와 함께 전입한 생후 48개월 미만 영유아",
+   "benefit": "첫째 15만원 24개월(360만원), 둘째 20만원 48개월(960만원), 셋째 30만원 60개월(1,800만원), 넷째 이상 40만원 60개월(2,400만원)",
+   "deadline": "상시 신청",
+   "deadline_end": null,
+   "how": "온라인: 정부24(www.gov.kr) 「행복출산」 / 방문: 거주지 관할 읍면동 행정복지센터",
+   "contact": "경상북도 상주시 건강증진과 054-537-5231",
+   "documents": [
+    "출산서비스 통합처리 신청서"
+   ],
+   "faq": [
+    {
+     "q": "다른 지역에서 아이와 함께 이사 왔는데 받을 수 있나요?",
+     "a": "타 시·군·구에서 부 또는 모와 함께 전입한 생후 48개월 미만 영유아가 대상이에요."
+    },
+    {
+     "q": "둘째를 낳으면 얼마를 받나요?",
+     "a": "둘째는 20만원씩 48개월 동안 지원받아 총 960만원이에요."
+    },
+    {
+     "q": "신청 기한이 있나요?",
+     "a": "신청 기간은 상시예요. 신청 전에 상주시 건강증진과(054-537-5231)로 확인해 보세요."
+    },
+    {
+     "q": "어디서 신청하나요?",
+     "a": "온라인은 정부24(www.gov.kr)의 「행복출산」에서, 방문은 거주지 관할 읍면동 행정복지센터에서 신청할 수 있어요."
+    },
+    {
+     "q": "어떤 서류가 필요한가요?",
+     "a": "신청인이 제출할 서류는 출산서비스 통합처리 신청서예요."
+    }
+   ],
+   "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001368&bnefType=all&svcId=511000000119",
+   "verified": "2026-12-21",
+   "audience": [
+    "임신육아"
+   ],
+   "url": "https://ai-x-flop.github.io/p/511000000119.html"
   },
   {
    "id": "630000000124",
