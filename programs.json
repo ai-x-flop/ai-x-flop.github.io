@@ -1,7 +1,7 @@
 {
  "site": "지원금체크",
- "updated": "2026-12-22",
- "count": 102,
+ "updated": "2026-12-23",
+ "count": 104,
  "programs": [
   {
    "id": "999000000050",
@@ -1865,7 +1865,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156218&bnefType=all&svcId=183000000010",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "보훈"
    ],
@@ -1910,7 +1910,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156316&bnefType=all&svcId=183000000011",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "보훈"
    ],
@@ -1954,7 +1954,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156417&bnefType=all&svcId=183000000013",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "장애",
     "보훈"
@@ -1999,7 +1999,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2148019&bnefType=all&svcId=183000000005",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "저소득",
     "아동청소년",
@@ -2047,7 +2047,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=760820&bnefType=all&svcId=SD0000016137",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "아동청소년",
     "위기"
@@ -2100,7 +2100,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=900010&bnefType=all&svcId=135200005003",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "저소득",
     "위기"
@@ -2147,7 +2147,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=900011&bnefType=all&svcId=135200005004",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "위기"
    ],
@@ -2199,7 +2199,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=900012&bnefType=all&svcId=135200005005",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "위기"
    ],
@@ -2250,7 +2250,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=900008&bnefType=all&svcId=135200005001",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "주거",
     "위기"
@@ -2304,7 +2304,7 @@
     }
    ],
    "official_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/397000000113",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "저소득",
     "어르신"
@@ -2349,7 +2349,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156421&bnefType=all&svcId=183000000017",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "어르신",
     "보훈"
@@ -2397,7 +2397,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=806439&bnefType=all&svcId=315000000114",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "아동청소년",
     "한부모"
@@ -2455,7 +2455,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=105992&bnefType=all&svcId=149200000009",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "저소득"
    ],
@@ -2505,7 +2505,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810326&bnefType=all&svcId=497000000124",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "임신육아"
    ],
@@ -2549,7 +2549,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156422&bnefType=all&svcId=183000000018",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "보훈"
    ],
@@ -2593,11 +2593,63 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156424&bnefType=all&svcId=183000000020",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "보훈"
    ],
    "url": "https://ai-x-flop.github.io/p/183000000020.html"
+  },
+  {
+   "id": "393000000112",
+   "name": "장수수당",
+   "category": "생활안정",
+   "region": "경기도 안산시",
+   "agency": "경기도 안산시",
+   "target": "안산시에 1년 이상 거주 중인 85세 이상 어르신(단, 기초연금 수급자는 제외)",
+   "benefit": "장수수당 월 30,000원 / 100세 축하금 500,000원(1회, 장수수당 대상자 중 100세가 되신 분)",
+   "deadline": "상시 신청",
+   "deadline_end": null,
+   "how": "주소지 관할 읍·면·동 주민센터 방문 신청",
+   "contact": "상록구 주민복지과 031-481-5213, 단원구 주민복지과 031-481-6217",
+   "documents": [
+    "신청서",
+    "위임장(대리신청서)",
+    "통장사본",
+    "그 밖의 서류는 자료에 '등'으로 적혀 있어요. 신청 전에 문의처로 확인해 보세요."
+   ],
+   "faq": [
+    {
+     "q": "장수수당은 얼마를 받나요?",
+     "a": "85세 이상 어르신께 월 30,000원을 지급해요."
+    },
+    {
+     "q": "100세 축하금은 누가 받나요?",
+     "a": "장수수당 대상자 중 100세가 되신 분께 500,000원을 1회 지급해요."
+    },
+    {
+     "q": "기초연금을 받고 있어도 신청할 수 있나요?",
+     "a": "기초연금 수급자는 지원 대상에서 제외돼요."
+    },
+    {
+     "q": "언제, 어떻게 지급되나요?",
+     "a": "85세가 되는 날이 속한 달부터 지급이 시작되고, 매월 15일에 개인별 계좌로 입금돼요."
+    },
+    {
+     "q": "어디서 신청하나요?",
+     "a": "주소지 관할 읍·면·동 주민센터에 방문해 신청해 주세요."
+    },
+    {
+     "q": "가족이 대신 신청할 수 있나요?",
+     "a": "구비서류에 위임장(대리신청서)이 적혀 있어요. 대리 신청 방법은 신청 전에 문의처에 확인해 주세요."
+    }
+   ],
+   "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001438&bnefType=all&svcId=393000000112",
+   "verified": "2026-12-23",
+   "audience": [
+    "저소득",
+    "어르신"
+   ],
+   "url": "https://ai-x-flop.github.io/p/393000000112.html"
   },
   {
    "id": "SPE000000010",
@@ -2641,7 +2693,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=681344&bnefType=all&svcId=SPE000000010",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "저소득",
     "장애"
@@ -2690,7 +2742,7 @@
     }
    ],
    "official_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/627000000112",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "저소득",
     "장애",
@@ -2736,7 +2788,7 @@
     }
    ],
    "official_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/644000000221",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "저소득",
     "장애",
@@ -2797,7 +2849,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=756537&bnefType=all&svcId=SD0000016119",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "저소득",
     "장애"
@@ -2846,7 +2898,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999159&bnefType=all&svcId=SBA000000050",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "저소득"
    ],
@@ -2896,7 +2948,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=716770&bnefType=all&svcId=SSE000000020",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "어르신"
    ],
@@ -2951,7 +3003,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2150430&bnefType=all&svcId=183000000007",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "보훈"
    ],
@@ -2993,7 +3045,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=812800&bnefType=all&svcId=449000000143",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "아동청소년",
     "청년",
@@ -3045,7 +3097,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2121703&bnefType=all&svcId=138300000051",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [
     "저소득",
     "아동청소년",
@@ -3145,7 +3197,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=811600&bnefType=all&svcId=135200005017",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "audience": [],
    "url": "https://ai-x-flop.github.io/p/135200005017.html"
   },
@@ -4274,6 +4326,50 @@
     "아동청소년"
    ],
    "url": "https://ai-x-flop.github.io/p/643000000156.html"
+  },
+  {
+   "id": "548000000124",
+   "name": "합천군 인구증가시책 지원",
+   "category": "임신·출산",
+   "region": "경상남도 합천군",
+   "agency": "경상남도 합천군",
+   "target": "합천군에 주민등록을 둔 부부·부모·학생, 합천군 전입자, 국적취득자 등(항목별로 달라요)",
+   "benefit": "결혼축하금, 출산(입양)장려금, 다자녀지원금, 학자금, 전입지원금, 전입학생지원금, 종량제봉투, 전입유공장려금, 국적취득자 지원",
+   "deadline": "상시 신청",
+   "deadline_end": null,
+   "how": "방문 신청 - 거주지 관할 읍면사무소",
+   "contact": "미래성장활력과 / 055-930-3587",
+   "documents": [
+    "인구증시책 지원 신청서 및 첨부서류"
+   ],
+   "faq": [
+    {
+     "q": "온라인으로도 신청할 수 있나요?",
+     "a": "자료에는 거주지 관할 읍면사무소에 방문해서 신청하는 방법만 안내되어 있어요. 다른 신청 방법은 미래성장활력과(055-930-3587)에 확인해 보세요."
+    },
+    {
+     "q": "출산(입양)장려금은 한 번에 받나요?",
+     "a": "아니요. 첫째 500만원, 둘째 700만원, 셋째 이상 1000만원 모두 5년에 나누어 지급돼요."
+    },
+    {
+     "q": "대학생 학자금은 누가 받을 수 있나요?",
+     "a": "2008.1.1. 이후 출생자로서, 출생등록일부터 고등학교 졸업일까지 군에 주소를 둔 대학생이 대상이에요. 지원 내용은 반기별 50만원이에요."
+    },
+    {
+     "q": "전입유공장려금은 얼마인가요?",
+     "a": "전입자 수에 따라 차등 지원된다고만 나와 있고, 구체적인 금액은 자료에 없어요. 신청 전에 미래성장활력과(055-930-3587)에 확인해 보세요."
+    },
+    {
+     "q": "신청 기한이 있나요?",
+     "a": "상시 신청이에요. 다만 지자체 공고는 바뀔 수 있으니, 신청 전에 문의처로 확인해 보세요."
+    }
+   ],
+   "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004994&bnefType=all&svcId=548000000124",
+   "verified": "2026-12-23",
+   "audience": [
+    "아동청소년"
+   ],
+   "url": "https://ai-x-flop.github.io/p/548000000124.html"
   },
   {
    "id": "SD0000002014",
