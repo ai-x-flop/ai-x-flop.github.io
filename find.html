@@ -20,12 +20,206 @@ nav.filters button.on{background:#dc1a74;color:#fff;border-color:#dc1a74}input#q
 footer{max-width:820px;margin:24px auto;padding:0 18px 30px;font-size:14px;color:#7d5366}:focus-visible{outline:3px solid #4a3fd0;outline-offset:2px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "나한테 맞는 지원금 찾기", "url": "https://ai-x-flop.github.io/find.html", "inLanguage": "ko", "description": "사는 곳과 상황(어르신·출산·장애·청년 등)으로 신청 가능한 정부·지자체 지원금 후보를 추리는 도구"}</script></head><body>
 <header><div><a href="index.html"><b>지원금체크</b></a><p>누가·얼마·어떻게 받는지<br>공식 자료로 정리했어요</p><img src="img/gogoma.webp" width="122" height="122" alt=""></div></header>
 <main><div class="card"><h1 style="font-size:24px">나한테 맞는 지원금 찾기</h1>
-<p class="meta">사는 곳과 해당하는 상황을 고르면, 지금 신청할 수 있는 10,851개 제도 가운데 해당될 수 있는 것을 추려 드려요. <b>받을 수 있다는 판정이 아니에요.</b> 소득·거주 기간 같은 세부 조건은 제도 페이지와 담당 기관에서 꼭 확인하세요. 고른 내용은 어디에도 저장·전송되지 않아요.</p>
+<p class="meta">사는 곳과 해당하는 상황을 고르면, 지금 신청할 수 있는 10,850개 제도 가운데 해당될 수 있는 것을 추려 드려요. <b>받을 수 있다는 판정이 아니에요.</b> 소득·거주 기간 같은 세부 조건은 제도 페이지와 담당 기관에서 꼭 확인하세요. 고른 내용은 어디에도 저장·전송되지 않아요.</p>
 <h2>1. 사는 곳</h2><select id="sido" style="padding:9px;font-size:16px;border-radius:8px"><option value="">선택 안 함(전국 제도만)</option><option>강원특별자치도</option><option>경기도</option><option>경상남도</option><option>경상북도</option><option>대구광역시</option><option>대전광역시</option><option>부산광역시</option><option>서울특별시</option><option>세종특별자치시</option><option>울산광역시</option><option>인천광역시</option><option>전남광주통합특별시</option><option>전북특별자치도</option><option>제주특별자치도</option><option>충청남도</option><option>충청북도</option></select> <select id="gu" style="padding:9px;font-size:16px;border-radius:8px;display:none"></select>
 <h2>2. 해당하는 상황 (여러 개 골라도 돼요)</h2><div id="sit"><label style="display:inline-block;margin:4px 10px 4px 0;font-size:15px"><input type="checkbox" value="저소득"> 수급자·차상위·소득 낮은 가구</label><label style="display:inline-block;margin:4px 10px 4px 0;font-size:15px"><input type="checkbox" value="어르신"> 어르신(60세 이상)</label><label style="display:inline-block;margin:4px 10px 4px 0;font-size:15px"><input type="checkbox" value="장애"> 장애가 있어요</label><label style="display:inline-block;margin:4px 10px 4px 0;font-size:15px"><input type="checkbox" value="임신육아"> 임신·출산·영유아 키워요</label><label style="display:inline-block;margin:4px 10px 4px 0;font-size:15px"><input type="checkbox" value="아동청소년"> 아동·청소년(18세 이하) 자녀</label><label style="display:inline-block;margin:4px 10px 4px 0;font-size:15px"><input type="checkbox" value="청년"> 청년·신혼부부</label><label style="display:inline-block;margin:4px 10px 4px 0;font-size:15px"><input type="checkbox" value="한부모"> 한부모·미혼부모</label><label style="display:inline-block;margin:4px 10px 4px 0;font-size:15px"><input type="checkbox" value="보훈"> 국가유공자·보훈 대상</label><label style="display:inline-block;margin:4px 10px 4px 0;font-size:15px"><input type="checkbox" value="구직"> 일자리를 찾고 있어요</label><label style="display:inline-block;margin:4px 10px 4px 0;font-size:15px"><input type="checkbox" value="주거"> 무주택·월세·전세</label><label style="display:inline-block;margin:4px 10px 4px 0;font-size:15px"><input type="checkbox" value="위기"> 갑자기 생계가 어려워졌어요</label><label style="display:inline-block;margin:4px 10px 4px 0;font-size:15px"><input type="checkbox" value="농어업"> 농어업인</label><label style="display:inline-block;margin:4px 10px 4px 0;font-size:15px"><input type="checkbox" value="창업"> 창업·소상공인</label><label style="display:inline-block;margin:4px 10px 4px 0;font-size:15px"><input type="checkbox" value="북향민"> 북한이탈주민</label></div>
 <h2>3. 낱말로 좁히기 (선택)</h2><input id="q" placeholder="예) 출산, 틀니, 월세, 장학금"></div>
 <div id="out"></div>
 <script>
+// 내 지원금 수첩 — 순수 계산 로직 (브라우저·Node 공용 ES 모듈)
+
+function formatValidDate(y, m, d) {
+  if (!Number.isInteger(y) || !Number.isInteger(m) || !Number.isInteger(d)) return null;
+  if (y < 1900 || y > 2100 || m < 1 || m > 12 || d < 1 || d > 31) return null;
+  const dt = new Date(Date.UTC(y, m - 1, d));
+  if (dt.getUTCFullYear() !== y || dt.getUTCMonth() !== m - 1 || dt.getUTCDate() !== d) {
+    return null;
+  }
+  return `${String(y).padStart(4, '0')}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+}
+
+function parseYMD(str) {
+  if (typeof str !== 'string') return null;
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(str);
+  if (!m) return null;
+  const y = Number(m[1]);
+  const mo = Number(m[2]);
+  const d = Number(m[3]);
+  if (!formatValidDate(y, mo, d)) return null;
+  return Date.UTC(y, mo - 1, d);
+}
+
+function todayKST(now = new Date()) {
+  const parts = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'Asia/Seoul',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).formatToParts(now);
+  const y = parts.find(p => p.type === 'year').value;
+  const m = parts.find(p => p.type === 'month').value;
+  const d = parts.find(p => p.type === 'day').value;
+  return `${y}-${m}-${d}`;
+}
+
+// 신청 기한 글에서 마감일을 읽는다. 확실한 것만 읽고, 애매하면 null(화면에는 '기간 확인')로 둔다.
+// 잘못 읽으면 받을 수 있는 제도가 '마감됨'으로 숨으므로, "2012. 7. 1. 이후 …" 같은 기준일은 마감일로 보지 않는다.
+const FULL_DATE_SRC = '(?:(\\d{4})년\\s*(\\d{1,2})월\\s*(\\d{1,2})일?|(\\d{4})[.\\-/]\\s*(\\d{1,2})[.\\-/]\\s*(\\d{1,2})\\.?)';
+const MD_DATE_SRC = '(?:(\\d{1,2})월\\s*(\\d{1,2})일?|(\\d{1,2})[.\\-/]\\s*(\\d{1,2})\\.?)';
+const TAIL_SRC = '(?:\\s*\\([^)]*\\)\\.?)?(?:\\s*(?:오전|오후)?\\s*\\d{1,2}(?::\\d{2}|시(?:\\s*\\d{1,2}분)?))?';
+const RANGE_SEP_SRC = '(?:\\s*(?:[~∼～]|부터)|\\s*[-–]\\s*(?=\\d)|\\s+-\\s+)';
+
+const PERIOD_RE = new RegExp(
+  `${FULL_DATE_SRC}${TAIL_SRC}(?:(${RANGE_SEP_SRC})\\s*(?:${FULL_DATE_SRC}${TAIL_SRC}|${MD_DATE_SRC}${TAIL_SRC})?)?`,
+  'g'
+);
+const SHORT_YEAR_RE = /\d{4}[.\-/]\s*\d{1,2}[.\-/]\s*\d{1,2}\.?|['‘’`]?(\d{2})\.\s*(\d{1,2})\.\s*(\d{1,2})/g;
+const FROM_EVENT_RE = /(?:로부터|날부터|일부터|후)[^/]{0,25}이내/;
+
+function parseEnd(text) {
+  if (typeof text !== 'string' || !text.trim()) return null;
+  if (FROM_EVENT_RE.test(text) || /연중\s*수시|매년/.test(text)) return null;   // 날짜가 지나도 계속 받거나 해마다 다시 받는 것
+  const src = text.replace(SHORT_YEAR_RE, (all, y, m, d) =>
+    y !== undefined && Number(y) >= 23 && Number(y) <= 35 && Number(m) >= 1 && Number(m) <= 12 ? `20${y}. ${m}. ${d}` : all);
+
+  let latest = null;
+  PERIOD_RE.lastIndex = 0;
+
+  let match;
+  while ((match = PERIOD_RE.exec(src)) !== null) {
+    const startY = Number(match[1] ?? match[4]);
+    const startM = Number(match[2] ?? match[5]);
+    const startD = Number(match[3] ?? match[6]);
+    let candidate = null;
+    if (match[7]) {
+      if (match[8] !== undefined || match[11] !== undefined) {
+        candidate = formatValidDate(Number(match[8] ?? match[11]), Number(match[9] ?? match[12]), Number(match[10] ?? match[13]));
+      } else if (match[14] !== undefined || match[16] !== undefined) {
+        const endM = Number(match[14] ?? match[16]);
+        const endD = Number(match[15] ?? match[17]);
+        const nextYear = endM < startM || (endM === startM && endD < startD);   // 12월 ~ 1월처럼 해를 넘김
+        candidate = formatValidDate(startY + (nextYear ? 1 : 0), endM, endD);
+      }
+      // 구분자(~, 부터) 뒤에 끝 날짜가 없으면 마감일 없음(null)으로 건너뜀
+    } else {
+      // 날짜 하나만 있을 때: '~날짜', '날짜까지', '마감 날짜', 또는 글 전체가 날짜일 때만 마감일
+      const before = src.slice(0, match.index), after = src.slice(match.index + match[0].length);
+      if (/[~∼～]\s*$/.test(before) || /마감일?\s*[:：]?\s*$/.test(before) || /^\s*(?:까지|한(?![가-힣])|마감)/.test(after) || !(before + after).replace(/[\s.()○◦·-]/g, '')) {
+        candidate = formatValidDate(startY, startM, startD);
+      }
+    }
+
+    if (candidate && (latest === null || candidate > latest)) latest = candidate;
+  }
+
+  return latest;
+}
+
+function daysLeft(end, today) {
+  if (!end) return null;
+  const endMs = parseYMD(end);
+  const todayMs = parseYMD(today);
+  if (endMs === null || todayMs === null) return null;
+  return Math.round((endMs - todayMs) / 86400000);
+}
+
+function ddayLabel(end, today) {
+  const diff = daysLeft(end, today);
+  if (diff === null) return '';
+  if (diff < 0) return '마감됨';
+  if (diff === 0) return '오늘 마감';
+  return `D-${diff}`;
+}
+
+function sortNotes(items, today) {
+  if (!Array.isArray(items)) return [];
+
+  const decorated = items.map(item => {
+    const done = item?.st === 2;
+    const diff = done ? null : daysLeft(item?.end, today);
+    let bucket;
+    if (done) bucket = 3;
+    else if (diff !== null && diff >= 0) bucket = 0;
+    else if (diff === null) bucket = 1;
+    else bucket = 2;
+    return { item, bucket, diff };
+  });
+
+  decorated.sort((a, b) => {
+    if (a.bucket !== b.bucket) return a.bucket - b.bucket;
+    if (a.bucket === 0) {
+      if (a.diff !== b.diff) return a.diff - b.diff;
+      return (b.item?.at0 || 0) - (a.item?.at0 || 0);
+    }
+    if (a.bucket === 1) {
+      return (b.item?.at0 || 0) - (a.item?.at0 || 0);
+    }
+    if (a.bucket === 2) {
+      if (a.diff !== b.diff) return b.diff - a.diff;
+      return (b.item?.at0 || 0) - (a.item?.at0 || 0);
+    }
+    return (b.item?.at2 || b.item?.at0 || 0) - (a.item?.at2 || a.item?.at0 || 0);
+  });
+
+  return decorated.map(x => x.item);
+}
+
+function mergeItems(a, b) {
+  const out = {};
+  const left = a && typeof a === 'object' ? a : {};
+  const right = b && typeof b === 'object' ? b : {};
+
+  for (const id of Object.keys(left)) {
+    out[id] = { ...left[id] };
+  }
+  for (const id of Object.keys(right)) {
+    const prev = out[id];
+    const next = right[id];
+    if (!prev || Number(next?.u || 0) > Number(prev?.u || 0)) {
+      out[id] = { ...next };
+    }
+  }
+  return out;
+}
+
+// 같은 뜻으로 찾는 말. 한 줄 안의 낱말은 서로 바꿔 찾아 준다(앱과 홈페이지가 이 파일을 함께 쓴다).
+const SAME = ['병원비 의료비 진료비 치료비', '핸드폰 휴대폰 통신비 통신요금 이동통신 전화요금', '실업급여 구직급여', '빚 채무', '이사비 이사비용 이전비', '난방비 난방 연료비 에너지바우처', '산후조리 산모 산후', '취직 취업', '아기 애기 영아 신생아 영유아', '안경 시력', '틀니 의치', '강아지 반려견 반려동물', '전기차 전기자동차 친환경차', '난임 시험관 인공수정', '노인 어르신', '학비 등록금 장학금 수업료', '장례 장제비 화장장려금', '도시락 급식', '카드빚 채무'].map(x => x.split(' '));
+const flat = s => String(s || '').toLowerCase().replace(/[\s·ㆍ‧・]+/g, '');   // '전기요금'으로 '전기 요금'도 찾게 띄어쓰기를 무시한다
+const kin = w => { const k = flat(w), r = SAME.find(g => g.includes(k)); return r ? [k, ...r.filter(x => x !== k)] : [k]; };
+
+// 이름에 이 말이 들어 있으면 그 상황 사람에게 바로 맞는 제도로 보고 앞에 둔다
+const CORE = { 저소득: /생계급여|의료급여|주거급여|교육급여|긴급복지|차상위|저소득|자활|에너지바우처/, 어르신: /노인|어르신|기초연금|치매|장기요양|경로|틀니/, 임신육아: /임신|임산부|출산|산모|신생아|육아|영아|영유아|부모급여|아동수당|첫만남|보육|기저귀|난임|양육수당|아이돌봄/, 아동청소년: /아동|청소년|어린이|학교|교육비|급식|학생|교육급여|고교/, 청년: /청년|신혼|대학생|장학/, 주거: /주거|월세|전세|주택|임대/, 구직: /구직|취업|실업|내일배움|일자리|직업훈련/, 창업: /소상공인|창업|자영업|상인|가맹점/, 장애: /장애/, 한부모: /한부모|미혼모|미혼부|청소년부모|양육비/, 위기: /긴급|위기/, 농어업: /농업|농어|농가|농민|농촌|어업|어촌|어민|직불/, 보훈: /보훈|유공|참전|독립|제대군인|고엽제/, 북향민: /북한이탈|북향민/ };
+
+function matches(program, { situations = [], gu = '', words = [] } = {}) {
+  if (!program || typeof program !== 'object') return false;
+  if (program.g && program.g !== gu) return false;
+  const S = Array.isArray(situations) ? situations : [], W = Array.isArray(words) ? words.filter(Boolean) : [];
+  if (S.length && !program.e && !(Array.isArray(program.a) ? program.a : []).some(a => S.includes(a))) return false;
+  if (!W.length) return true;
+  const hay = flat(`${program.n || ''} ${program.t || ''} ${program.b || ''} ${program.k || ''}`);
+  return W.every(w => kin(w).some(k => hay.includes(k)));
+}
+
+// 고른 조건에 맞는 제도를 보여 줄 순서로: 우리 시·군·구 → 시·도 → 전국, 그 안에서 대출은 뒤로 → 이름에 낱말이 든 것 → 여러 상황이 맞는 것 → 많이 찾는 것
+function pick(programs, { situations = [], gu = '', words = [] } = {}) {
+  const loan = words.some(w => /대출|융자|대부|보증|빌리/.test(w));       // 빌리는 돈을 찾는 사람에게는 뒤로 미루지 않는다
+  return programs.filter(p => matches(p, { situations, gu, words })).map(p => {
+    const a = p.a || [], m = a.filter(x => situations.includes(x)).length, n = flat(p.n);
+    return { p, lv: p.g ? 0 : p.s ? 1 : 2, y: loan ? 0 : p.y || 0, m, w: words.filter(x => kin(x).some(k => n.includes(k))).length,
+      v: (p.v || 0) / (1 + a.length - m) * (situations.some(x => CORE[x]?.test(p.n)) ? 6 : 1), x: a.filter(z => !situations.includes(z)) };
+  }).sort((a, b) => a.lv - b.lv || a.y - b.y || b.w - a.w || b.m - a.m || b.v - a.v || (b.p.c || 0) - (a.p.c || 0));
+}
+
+// 하나도 안 나올 때 '혹시 이 말인가요?': 제도 이름에 있는 낱말 가운데 자모 하나만 다른 것
+const jamo = s => { let o = ''; for (const c of s) { const n = c.charCodeAt(0) - 44032; o += n < 0 || n > 11171 ? c : String.fromCharCode(0x1100 + (n / 588 | 0), 0x1161 + ((n % 588) / 28 | 0)) + (n % 28 ? String.fromCharCode(0x11a7 + n % 28) : ''); } return o; };
+function near(a, b) { if (Math.abs(a.length - b.length) > 1) return false; let i = 0; while (i < a.length && a[i] === b[i]) i++; const x = a.length > b.length ? 1 : 0, y = b.length > a.length ? 1 : 0; return a.slice(i + (y ? 0 : 1)) === b.slice(i + (x ? 0 : 1)); }
+function suggest(words, programs) {
+  const count = new Map(); let hit = false;
+  for (const p of programs) for (const t of String(p.n || '').split(/[^가-힣]+/)) for (let l = 2; l <= Math.min(8, t.length); l++) { const k = t.slice(0, l); count.set(k, (count.get(k) || 0) + 1); }
+  const out = words.map(w => { const k = flat(w); if (programs.some(p => matches(p, { gu: p.g || '', words: [w] })) || k.length < 2) return w; const j = jamo(k); let best = '', c = 0; for (const [t, n] of count) if (n > c && near(j, jamo(t))) { best = t; c = n; } if (best) hit = true; return best || w; });
+  return hit ? out.join(' ') : '';
+}
+
 const L={"저소득": "수급자·차상위·소득 낮은 가구", "어르신": "어르신(60세 이상)", "장애": "장애가 있어요", "임신육아": "임신·출산·영유아 키워요", "아동청소년": "아동·청소년(18세 이하) 자녀", "청년": "청년·신혼부부", "한부모": "한부모·미혼부모", "보훈": "국가유공자·보훈 대상", "구직": "일자리를 찾고 있어요", "주거": "무주택·월세·전세", "위기": "갑자기 생계가 어려워졌어요", "농어업": "농어업인", "창업": "창업·소상공인", "북향민": "북한이탈주민"},C={};
 const sido=document.getElementById('sido'),gu=document.getElementById('gu'),q=document.getElementById('q'),out=document.getElementById('out');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -38,10 +232,7 @@ async function run(){
  if(!S.length&&!w.length){out.innerHTML='<div class="card meta">상황을 고르거나 낱말을 넣어 주세요. 지역별 전체 목록은 <a href="index.html">첫 화면</a>에 있어요.</div>';return}
  out.innerHTML='<div class="card meta">찾는 중…</div>';
  const P=await data();
- const W=p=>w.filter(x=>p.n.includes(x)).length;   // 빌리는 돈은 뒤로, 이름에 낱말이 든 것 먼저, 그다음 정부24 조회수
- const V=p=>p.g?0:p.s?1:2;   // 사는 곳을 고르면 우리 시·군·구 → 시·도 → 전국(유저 2026-12-27)
- let hit=P.filter(p=>(!p.g||p.g===g)&&(!S.length||p.e||p.a.some(a=>S.includes(a)))&&w.every(x=>(p.n+' '+p.t+' '+p.b+' '+p.k).includes(x)));
- hit=hit.map(p=>({p,m:p.a.filter(a=>S.includes(a)).length,x:p.a.filter(a=>!S.includes(a))})).sort((a,b)=>(V(a.p)-V(b.p))||((a.p.y||0)-(b.p.y||0))||(W(b.p)-W(a.p))||(b.m-a.m)||((b.p.v||0)/(1+b.x.length)-(a.p.v||0)/(1+a.x.length)));
+ let hit=pick(P,{situations:S,gu:g,words:w});   // 순서는 앱과 같은 규칙(jiwon-note/public/logic.js pick)
  const N=hit.length;hit=hit.slice(0,300);
  out.innerHTML='<div class="card"><b>해당될 수 있는 제도 '+N+'개</b><span class="meta"> · '+(sido.value?'우리 동네 → 전국, 많이 찾는 순':'많이 찾는 순')+(N>300?' · 위 300개만 보여요, 낱말로 좁혀 보세요':'')+'</span></div>'+hit.map(({p,x})=>
   '<a class="item card" href="p/'+p.i+'.html" style="display:block;text-decoration:none;color:inherit"><span class="pill">'+esc(p.d)+'</span><span class="pill cat">'+esc(p.s?(p.s+(p.g?' '+p.g:'')):'전국')+'</span><span class="pill cat">'+(p.c?'✅ 정리':'📄 공식 원문')+'</span>'+(p.y?'<span class="pill cat">대출·보증</span>':'')+
