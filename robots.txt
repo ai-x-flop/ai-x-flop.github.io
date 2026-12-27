@@ -31,4 +31,5 @@ Allow: /
 User-agent: Yeti
 Allow: /
 
+Sitemap: https://ai-x-flop.github.io/sitemap-main.xml
 Sitemap: https://ai-x-flop.github.io/sitemap.xml
