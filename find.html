@@ -38,10 +38,11 @@ async function run(){
  if(!S.length&&!w.length){out.innerHTML='<div class="card meta">상황을 고르거나 낱말을 넣어 주세요. 지역별 전체 목록은 <a href="index.html">첫 화면</a>에 있어요.</div>';return}
  out.innerHTML='<div class="card meta">찾는 중…</div>';
  const P=await data();
+ const V=p=>p.g?0:p.s?1:2;   // 사는 곳을 고르면 우리 시·군·구 → 시·도 → 전국(유저 2026-12-27)
  let hit=P.filter(p=>(!p.g||p.g===g)&&(!S.length||p.e||p.a.some(a=>S.includes(a)))&&w.every(x=>(p.n+' '+p.t+' '+p.b+' '+p.k).includes(x)));
- hit=hit.map(p=>({p,m:p.a.filter(a=>S.includes(a)).length,x:p.a.filter(a=>!S.includes(a))})).sort((a,b)=>(b.m-a.m)||(b.p.c-a.p.c)||(a.x.length-b.x.length)||((b.p.s?1:0)-(a.p.s?1:0)));
- const N=hit.length;hit=hit.slice(0,150);
- out.innerHTML='<div class="card"><b>해당될 수 있는 제도 '+N+'개</b><span class="meta"> · 고른 상황과 많이 겹치는 순'+(N>150?' · 위 150개만 보여요, 낱말로 좁혀 보세요':'')+'</span></div>'+hit.map(({p,x})=>
+ hit=hit.map(p=>({p,m:p.a.filter(a=>S.includes(a)).length,x:p.a.filter(a=>!S.includes(a))})).sort((a,b)=>(V(a.p)-V(b.p))||(b.m-a.m)||(b.p.c-a.p.c)||(a.x.length-b.x.length));
+ const N=hit.length;hit=hit.slice(0,300);
+ out.innerHTML='<div class="card"><b>해당될 수 있는 제도 '+N+'개</b><span class="meta"> · '+(sido.value?'우리 동네 → 전국 순':'고른 상황과 많이 겹치는 순')+(N>300?' · 위 300개만 보여요, 낱말로 좁혀 보세요':'')+'</span></div>'+hit.map(({p,x})=>
   '<a class="item card" href="p/'+p.i+'.html" style="display:block;text-decoration:none;color:inherit"><span class="pill">'+esc(p.d)+'</span><span class="pill cat">'+esc(p.s?(p.s+(p.g?' '+p.g:'')):'전국')+'</span><span class="pill cat">'+(p.c?'✅ 정리':'📄 공식 원문')+'</span>'+
   '<h3>'+esc(p.n)+'</h3><p><b>누가</b> '+esc(p.t)+'</p><p><b>무엇을</b> '+esc(p.b)+'</p>'+(x.length?'<p class="meta">함께 맞아야 할 수 있는 조건: '+x.map(a=>esc(L[a])).join(', ')+'</p>':'')+'</a>').join('');
 }
