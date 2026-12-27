@@ -38,12 +38,13 @@ async function run(){
  if(!S.length&&!w.length){out.innerHTML='<div class="card meta">상황을 고르거나 낱말을 넣어 주세요. 지역별 전체 목록은 <a href="index.html">첫 화면</a>에 있어요.</div>';return}
  out.innerHTML='<div class="card meta">찾는 중…</div>';
  const P=await data();
+ const W=p=>w.filter(x=>p.n.includes(x)).length;   // 빌리는 돈은 뒤로, 이름에 낱말이 든 것 먼저, 그다음 정부24 조회수
  const V=p=>p.g?0:p.s?1:2;   // 사는 곳을 고르면 우리 시·군·구 → 시·도 → 전국(유저 2026-12-27)
  let hit=P.filter(p=>(!p.g||p.g===g)&&(!S.length||p.e||p.a.some(a=>S.includes(a)))&&w.every(x=>(p.n+' '+p.t+' '+p.b+' '+p.k).includes(x)));
- hit=hit.map(p=>({p,m:p.a.filter(a=>S.includes(a)).length,x:p.a.filter(a=>!S.includes(a))})).sort((a,b)=>(V(a.p)-V(b.p))||(b.m-a.m)||(b.p.c-a.p.c)||(a.x.length-b.x.length));
+ hit=hit.map(p=>({p,m:p.a.filter(a=>S.includes(a)).length,x:p.a.filter(a=>!S.includes(a))})).sort((a,b)=>(V(a.p)-V(b.p))||((a.p.y||0)-(b.p.y||0))||(W(b.p)-W(a.p))||(b.m-a.m)||((b.p.v||0)/(1+b.x.length)-(a.p.v||0)/(1+a.x.length)));
  const N=hit.length;hit=hit.slice(0,300);
- out.innerHTML='<div class="card"><b>해당될 수 있는 제도 '+N+'개</b><span class="meta"> · '+(sido.value?'우리 동네 → 전국 순':'고른 상황과 많이 겹치는 순')+(N>300?' · 위 300개만 보여요, 낱말로 좁혀 보세요':'')+'</span></div>'+hit.map(({p,x})=>
-  '<a class="item card" href="p/'+p.i+'.html" style="display:block;text-decoration:none;color:inherit"><span class="pill">'+esc(p.d)+'</span><span class="pill cat">'+esc(p.s?(p.s+(p.g?' '+p.g:'')):'전국')+'</span><span class="pill cat">'+(p.c?'✅ 정리':'📄 공식 원문')+'</span>'+
+ out.innerHTML='<div class="card"><b>해당될 수 있는 제도 '+N+'개</b><span class="meta"> · '+(sido.value?'우리 동네 → 전국, 많이 찾는 순':'많이 찾는 순')+(N>300?' · 위 300개만 보여요, 낱말로 좁혀 보세요':'')+'</span></div>'+hit.map(({p,x})=>
+  '<a class="item card" href="p/'+p.i+'.html" style="display:block;text-decoration:none;color:inherit"><span class="pill">'+esc(p.d)+'</span><span class="pill cat">'+esc(p.s?(p.s+(p.g?' '+p.g:'')):'전국')+'</span><span class="pill cat">'+(p.c?'✅ 정리':'📄 공식 원문')+'</span>'+(p.y?'<span class="pill cat">대출·보증</span>':'')+
   '<h3>'+esc(p.n)+'</h3><p><b>누가</b> '+esc(p.t)+'</p><p><b>무엇을</b> '+esc(p.b)+'</p>'+(x.length?'<p class="meta">함께 맞아야 할 수 있는 조건: '+x.map(a=>esc(L[a])).join(', ')+'</p>':'')+'</a>').join('');
 }
 sido.onchange=async()=>{await fillGu();run()};gu.onchange=run;document.getElementById('sit').onchange=run;q.oninput=run;run();
