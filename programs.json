@@ -1,7 +1,7 @@
 {
  "site": "지원금체크",
- "updated": "2027-01-02",
- "count": 118,
+ "updated": "2027-01-03",
+ "count": 120,
  "programs": [
   {
    "id": "SD0000007672",
@@ -96,6 +96,51 @@
     "임신육아"
    ],
    "url": "https://ai-x-flop.github.io/p/404000000108.html"
+  },
+  {
+   "id": "GPV000000110",
+   "name": "제대군인 전직지원금",
+   "category": "생활안정",
+   "region": "전국",
+   "agency": "국가보훈부",
+   "target": "5년이상 ~ 19년 6개월 미만 복무하고 전역한 실업 상태의 군인연금 비대상 제대군인으로, 적극적으로 구직활동을 하는 분",
+   "benefit": "중기복무자는 매월 58만원, 장기복무자는 매월 81만원씩 6개월 동안 지원해요",
+   "deadline": "전역 후 6개월 이내",
+   "deadline_end": null,
+   "how": "복지로 안내 기준 보훈(지)청, 제대군인지원센터에 신청해요",
+   "contact": "제대군인지원센터 1666-9279, 보훈상담센터 1577-0606",
+   "documents": [
+    "적극적 구직활동 증명 서류",
+    "일시금 지급 신청 시 필요한 취·창업 입증 서류"
+   ],
+   "faq": [
+    {
+     "q": "전직지원금을 받는 중에 취업하면 지원이 끊기나요?",
+     "a": "지원 기간 중 취업이나 창업을 하면 남은 달까지 받을 총 지급액의 50%를 일시금으로 받을 수 있어요. 복지로 안내에는 해당 달부터, 정부24 안내에는 다음 달부터 남은 달까지로 적혀 있으니 신청 전에 제대군인지원센터에 확인해 주세요. 일시금을 신청할 때는 취·창업 입증 서류가 필요해요."
+    },
+    {
+     "q": "아프거나 출산으로 구직활동을 못 하면 지급이 중단되나요?",
+     "a": "적극적으로 구직활동을 하지 않으면 지급이 중단되지만, 본인의 질병·부상·임신·출산 및 천재지변의 경우는 예외예요."
+    },
+    {
+     "q": "군인연금을 받고 있어도 신청할 수 있나요?",
+     "a": "군인연금법에 따른 퇴직연금, 퇴역연금일시금 및 퇴역연금공제일시금 중 어느 하나를 받았거나 받고 있다면 선정에서 제외돼요."
+    },
+    {
+     "q": "전역한 지 6개월이 지났는데 신청할 수 있나요?",
+     "a": "전역한 지 6개월이 지난 후에 전직지원금 지급을 신청하면 선정에서 제외돼요."
+    },
+    {
+     "q": "어디에 문의하면 되나요?",
+     "a": "제대군인지원센터 1666-9279 또는 보훈상담센터 1577-0606으로 문의하실 수 있어요."
+    }
+   ],
+   "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=61915&bnefType=all&svcId=GPV000000110",
+   "verified": "2027-01-02",
+   "audience": [
+    "구직"
+   ],
+   "url": "https://ai-x-flop.github.io/p/GPV000000110.html"
   },
   {
    "id": "332000000104",
@@ -677,7 +722,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=510258&bnefType=all&svcId=507000000642",
-   "verified": "2026-12-31",
+   "verified": "2027-01-02",
    "audience": [
     "농어업"
    ],
@@ -731,7 +776,7 @@
     }
    ],
    "official_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/154300005042",
-   "verified": "2026-12-31",
+   "verified": "2027-01-02",
    "audience": [
     "농어업"
    ],
@@ -775,7 +820,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999119&bnefType=all&svcId=999000000036",
-   "verified": "2026-12-31",
+   "verified": "2027-01-02",
    "audience": [
     "저소득",
     "장애",
@@ -1983,7 +2028,7 @@
    "agency": "국세청",
    "target": "2026년에 근로소득이 있어 연말정산을 하는 근로자",
    "benefit": "월세액 세액공제, 보육수당 비과세, 교육비 세액공제, 신용카드 등 소득공제 한도, 고향사랑기부금, 자녀세액공제 나이 변경",
-   "deadline": "상시 신청",
+   "deadline": "회사에 서류 내는 날은 회사마다 달라요",
    "deadline_end": null,
    "how": "홈택스 연말정산 간소화 서비스에서 소득·세액공제 증명자료 조회, 회사에 공제 서류 제출",
    "contact": "국세상담센터 126",
@@ -5062,7 +5107,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2126303&bnefType=all&svcId=161300000103",
-   "verified": "2027-01-01",
+   "verified": "2027-01-02",
    "audience": [
     "청년",
     "주거"
@@ -5119,7 +5164,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2119801&bnefType=all&svcId=630000000656",
-   "verified": "2026-12-31",
+   "verified": "2027-01-02",
    "audience": [
     "주거"
    ],
@@ -5169,7 +5214,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999201&bnefType=all&svcId=125000000004",
-   "verified": "2026-12-31",
+   "verified": "2027-01-02",
    "audience": [
     "북향민"
    ],
@@ -5214,7 +5259,7 @@
     }
    ],
    "official_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/SCY000000080",
-   "verified": "2026-12-31",
+   "verified": "2027-01-02",
    "audience": [
     "저소득",
     "임신육아",
@@ -5277,7 +5322,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2109109&bnefType=all&svcId=628000000176",
-   "verified": "2026-12-31",
+   "verified": "2027-01-02",
    "audience": [
     "청년",
     "주거"
@@ -5329,7 +5374,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2130316&bnefType=all&svcId=650000001119",
-   "verified": "2026-12-31",
+   "verified": "2027-01-02",
    "audience": [
     "저소득",
     "청년",
@@ -5383,7 +5428,7 @@
     }
    ],
    "official_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/336000000096",
-   "verified": "2026-12-31",
+   "verified": "2027-01-02",
    "audience": [
     "저소득",
     "주거"
@@ -5438,7 +5483,7 @@
     }
    ],
    "official_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/650000000269",
-   "verified": "2026-12-31",
+   "verified": "2027-01-02",
    "audience": [
     "임신육아",
     "청년",
@@ -5484,7 +5529,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005548&bnefType=all&svcId=464000000125",
-   "verified": "2026-12-31",
+   "verified": "2027-01-02",
    "audience": [
     "저소득",
     "주거"
@@ -5535,7 +5580,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001801&bnefType=all&svcId=626000000113",
-   "verified": "2026-12-31",
+   "verified": "2027-01-02",
    "audience": [
     "청년",
     "주거"
@@ -5589,11 +5634,59 @@
     }
    ],
    "official_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/646000000122",
-   "verified": "2026-12-31",
+   "verified": "2027-01-02",
    "audience": [
     "청년"
    ],
    "url": "https://ai-x-flop.github.io/p/646000000122.html"
+  },
+  {
+   "id": "161300000088",
+   "name": "청년주택드림 청약통장",
+   "category": "주거·자립",
+   "region": "전국",
+   "agency": "국토교통부",
+   "target": "19~34세이고 연 5천만원 이하의 소득이 있는 무주택자",
+   "benefit": "2년 이상 가입하면 우대금리 1.7%p를 최대 10년 받고(원금 5,000만원까지), 이자소득 비과세 혜택도 한도 안에서 받아요.",
+   "deadline": "상시 신청",
+   "deadline_end": null,
+   "how": "주택도시기금 수탁은행(우리, 국민, 신한, 농협, 기업, 하나, 대구, 부산, 경남은행)에 방문하여 신청",
+   "contact": "주택도시보증공사 기금관리실 1566-9009",
+   "documents": [
+    "청년우대형 주택청약종합저축 가입 및 과세특례 신청용 소득확인증명서(홈택스) 및 소득원천징수 영수증 등",
+    "병적증명서 또는 군복무 확인서 등(현역병 등 및 현역병 등으로서 복무를 마친 자에 한함)",
+    "신분증",
+    "병적증명서(병역기간 인정을 원하는 경우에 한함) 등"
+   ],
+   "faq": [
+    {
+     "q": "군대를 다녀왔는데 나이 기준을 넘었어요. 신청할 수 있나요?",
+     "a": "연령 기준은 19세 이상 ~ 34세 이하이고, 병역기간은 최대 6년까지 인정돼요. 병역기간 인정을 원하시면 병적증명서를 준비해 주세요."
+    },
+    {
+     "q": "어디에서 신청하나요?",
+     "a": "주택도시기금 수탁은행(우리, 국민, 신한, 농협, 기업, 하나, 대구, 부산, 경남은행)에 방문해서 신청하시면 돼요."
+    },
+    {
+     "q": "소득이 없어도 가입할 수 있나요?",
+     "a": "지원 대상은 연 5천만원 이하의 소득이 있는 무주택자예요. 우대금리 기준도 소득이 있는 분을 대상으로 하며, 직전년도 소득이 5천만원 이하인 경우예요. 근로소득, 사업소득 및 기타소득을 인정해요."
+    },
+    {
+     "q": "소득공제는 얼마나 받을 수 있나요?",
+     "a": "현 주택청약종합저축과 동일하게 무주택세대주에게 연 300만원 한도로 40%까지 소득공제를 제공해요. 대상은 과세기간 소득이 7천만원 이하인 근로소득자(일용근로자 제외)이면서 무주택세대의 세대주예요."
+    },
+    {
+     "q": "정해진 신청 기간이 있나요?",
+     "a": "상시 신청이에요. 신청 전에 주택도시보증공사 기금관리실(1566-9009)에 확인해 주세요."
+    }
+   ],
+   "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999078&bnefType=all&svcId=161300000088",
+   "verified": "2027-01-02",
+   "audience": [
+    "청년",
+    "주거"
+   ],
+   "url": "https://ai-x-flop.github.io/p/161300000088.html"
   },
   {
    "id": "SSE000000170",
@@ -5637,7 +5730,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=72548&bnefType=all&svcId=SSE000000170",
-   "verified": "2026-12-31",
+   "verified": "2027-01-02",
    "audience": [
     "저소득",
     "어르신"
@@ -5683,7 +5776,7 @@
     }
    ],
    "official_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=16171&bnefType=all&svcId=WII000000320",
-   "verified": "2026-12-31",
+   "verified": "2027-01-02",
    "audience": [
     "어르신",
     "장애"
@@ -5728,7 +5821,7 @@
     }
    ],
    "official_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/WII000000400",
-   "verified": "2026-12-31",
+   "verified": "2027-01-02",
    "audience": [
     "장애",
     "임신육아",
